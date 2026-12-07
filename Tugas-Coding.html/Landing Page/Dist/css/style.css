@@ -175,6 +175,7 @@
     margin-bottom: 15px;
     font-weight: 700;
 }
+
 .produk-box {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -223,6 +224,12 @@
 @media (max-width: 778px) {
     .produk .produk-box {
         grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 375px) {
+    .produk .produk-box {
+        grid-template-columns: 1fr;
     }
 }
 /* Produk */
@@ -336,6 +343,12 @@
     }
 }
 
+@media (max-width: 375px) {
+    .proses-box {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Proses */
 
 /* Keunggulan */
@@ -393,6 +406,12 @@
     background-color: #75E9E5;
     color: black;
     transition: all .3s ease;
+}
+
+@media (max-width: 375px) {
+    .unggulan-box {
+        grid-template-columns: 1fr;
+    }
 }
 /* Keunggulan */
 
