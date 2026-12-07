@@ -112,6 +112,25 @@
     }
 }
 
+@media (max-width: 375px) {
+    .navbar-box .navbar-logo {
+        justify-content: center;
+        position: fixed;
+        top: 0;
+        left: 0%;
+        transform: translateX(0%);
+        background-color:#DF802C;
+        padding: 0px 200px 10px 10px;
+    }
+    .navbar-box .box a {
+        justify-content: center;
+        position: fixed;
+        top: 5px;
+        right: 2%;
+        transform: translateX(0%);
+    }
+}
+
 /* Navbar Styles */
 
 /* Hero */
